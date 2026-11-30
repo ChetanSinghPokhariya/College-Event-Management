@@ -1,0 +1,4 @@
+EVENT SCHEDULE
+TechFest 2026      | 12 Dec 2026 | 9:00 AM - 5:00 PM | Main Auditorium
+Cultural Fest      | 15 Dec 2026 | 4:00 PM - 8:00 PM | Open Air Theatre
+AI/ML Workshop     | 18 Dec 2026 | 10:00 AM - 1:00 PM | Computer Lab 3
