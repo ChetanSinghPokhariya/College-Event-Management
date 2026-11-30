@@ -2,3 +2,5 @@ UPCOMING COLLEGE EVENTS - Amity University Bengaluru
 1. TechFest 2026 - Inter-college hackathon and coding contest
 2. Cultural Fest 'Rhythm' - Music, dance and drama competitions
 3. AI/ML Workshop - Hands-on session on machine learning with Python
+4. Sports Meet 2026 - Inter-department cricket, football and athletics
+5. Placement Readiness Bootcamp - Resume building and mock interviews
